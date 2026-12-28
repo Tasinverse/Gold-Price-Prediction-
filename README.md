@@ -15,7 +15,7 @@ A machine learning study forecasting gold prices (`GLD`) from historical financi
 - **Dataset:** **2,290** complete records spanning **2008–2018** with an **80% / 20%** train–test split (**1,832** train / **458** test samples).
 - **Models Evaluated:** Multiple Linear Regression, Random Forest Regression, and Gradient Boosting Regression (with Random Forest highlighted as the primary model in the final evaluation).
 - **Key Finding:** Silver (`SLV`) exhibits the strongest linear correlation with gold (`0.9`), while ensemble learning with Random Forest closely tracks actual `GLD` trends across the test set, outperforming purely linear assumptions.
-- **Full Report:** [`Gold_Price_Prediction_Report.pdf`](./Gold_Price_Prediction_Report.pdf)
+
 
 ---
 
@@ -112,7 +112,6 @@ Model assessment in the study uses:
 - **Actual vs. Predicted Comparison (`Figure 03` in Report):** Evaluated over the **458**-point test set (`20%` split), the predicted `GLD` trajectory closely overlaps actual gold prices across the full range (~`70` to ~`180`).
 - **Error Behavior:** Minor visual discrepancies occur around abrupt fluctuations, consistent with sudden market events or unmodeled macroeconomic shocks (such as inflation expectations, interest rate changes, or investor sentiment).
 - **Model Takeaway:** The **Random Forest** model effectively captures the underlying patterns connecting `GLD` to `SPX`, `USO`, `SLV`, and `EUR/USD`, demonstrating strong potential for financial forecasting.
-- *Note:* The attached report presents the visual Actual vs. Predicted evaluation (`Figure 03`) without reporting tabulated scalar `MSE`, `RMSE`, `MAE`, or `R²` values.
 
 ---
 
@@ -123,11 +122,6 @@ To run or reproduce the Python workflow in this project locally, install standar
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn
 ```
-
-### Documented Project File
-- `Gold_Price_Prediction_Report.pdf` — Full 4-page technical report covering abstract, literature review, methodology, dataset summary tables, exploratory/correlation plots, and results discussion.
-
----
 
 ## Future Improvements
 
