@@ -139,19 +139,3 @@ pip install numpy pandas matplotlib seaborn scikit-learn
 
 ---
 
-<details>
-<summary><strong>References (from Report)</strong></summary>
-
-1. W. Du and J. Schreger, "Local Currency Sovereign Risk," *SSRN Scholarly Paper ID 2976788*, Dec. 2013.
-2. J. Jagerson and S. W. Hansen, *All About Investing in Gold*, McGraw-Hill Publishing, 2011.
-3. H. Naser, "Can Gold Investments Provide a Good Hedge Against Inflation? An Empirical Analysis," *Int. J. Econ. Financ. Issues*, vol. 7, no. 1, pp. 470–475, 2017.
-4. P. Khaemasunun, "Forecasting Thai gold prices," 2014.
-5. S. M. Hammoudeh, Y. Yuan, M. McAleer, and M. A. Thompson, "Precious metals-exchange rate volatility transmissions and hedging strategies," *Int. Rev. Econ. Finance*, vol. 19, no. 4, pp. 633–647, 2010.
-6. A. Han, K. K. Lai, S. Wang, and S. Xu, "An interval method for studying the relationship between the Australian dollar exchange rate and the gold price," *J. Syst. Sci. Complex.*, vol. 25, no. 1, pp. 121–132, 2012.
-7. B. T. Ewing and F. Malik, "Volatility transmission between gold and oil futures under structural breaks," *Int. Rev. Econ. Finance*, vol. 25, pp. 113–121, 2013.
-8. D. Ghosh, E. J. Levin, P. Macmillan, and R. E. Wright, "Gold as an inflation hedge?," *Stud. Econ. Finance*, vol. 22, no. 1, pp. 1–25, 2004.
-9. H. Mombeini and A. Yazdani-Chamzini, "Modeling gold price via artificial neural network," *J. Econ. Bus. Manag.*, vol. 3, no. 7, pp. 699–703, 2015.
-
-</details>
-
----
