@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/ML-Regression-10B981)
 ![Dataset](https://img.shields.io/badge/Dataset-2008--2018%20(2%2C290%20rows)-2563EB)
-![Report](https://img.shields.io/badge/Paper-PDF-DC2626)](./Gold_Price_Prediction_Report.pdf)
+![Report](https://img.shields.io/badge/Paper-PDF-DC2626)]
 
 A machine learning study forecasting gold prices (`GLD`) from historical financial market indicators equity index (`SPX`), oil fund (`USO`), silver (`SLV`), and exchange rate (`EUR/USD`) covering the period **2008–2018**. Implemented in Python, the workflow compares statistical and ensemble regression models to capture both linear and non-linear market relationships.
 
